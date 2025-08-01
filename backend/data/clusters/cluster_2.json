@@ -1,0 +1,11 @@
+{
+  "label": "Masked individuals",
+  "summary": "This visual style features images of individuals wearing masks in various outfits such as jackets, scarves, and hoodies, often with a color palette dominated by shades of gray and blue.",
+  "cluster": 2,
+  "colors": [
+    "#595556",
+    "#c6cace",
+    "#a4b0b9"
+  ],
+  "count": 10
+}

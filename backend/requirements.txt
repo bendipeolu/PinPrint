@@ -1,0 +1,6 @@
+playwright
+torch
+transformers
+requests
+Pillow
+scikit-learn
